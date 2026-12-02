@@ -1,0 +1,154 @@
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f3f8;
+    color: #263247;
+}
+
+header {
+    background: #243b64;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+main {
+    max-width: 1100px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.planta, .informacoes {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+h2 {
+    color: #243b64;
+    margin-top: 0;
+}
+
+svg {
+    width: 100%;
+    height: auto;
+}
+
+.item {
+    cursor: pointer;
+}
+
+.item rect {
+    stroke: #8b795e;
+    stroke-width: 1.5;
+    fill: #d9c6a5;
+    transition: .2s;
+}
+
+.item:hover rect {
+    fill: #f2ca79;
+    stroke: #243b64;
+    stroke-width: 3;
+}
+
+.item text {
+    font-size: 11px;
+    fill: #333;
+    text-anchor: middle;
+    pointer-events: none;
+}
+
+.eletronico rect {
+    fill: #d1d1ca;
+    stroke: #777;
+}
+
+.hidraulica rect {
+    fill: #b9e0ee;
+    stroke: #3984a8;
+}
+
+.porta {
+    fill: #f4bd45;
+    stroke: #9c751f;
+}
+
+.info-card {
+    background: #f1f5fb;
+    border-left: 5px solid #4269a6;
+    padding: 15px;
+    border-radius: 6px;
+    min-height: 150px;
+    line-height: 1.6;
+}
+
+.info-card h3 {
+    margin-top: 0;
+    color: #243b64;
+}
+
+.legenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+.legenda span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.cor {
+    width: 18px;
+    height: 18px;
+    display: inline-block;
+    border: 1px solid #777;
+}
+
+.movel {
+    background: #d9c6a5;
+}
+
+.eletrico {
+    background: #d1d1ca;
+}
+
+.hidraulico {
+    background: #b9e0ee;
+}
+
+.porta-cor {
+    background: #f4bd45;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #666;
+}
+
+@media(max-width: 750px) {
+    .conteudo {
+        grid-template-columns: 1fr;
+    }
+}
